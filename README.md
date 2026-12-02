@@ -14,15 +14,15 @@ x install oh-my-pi
 
 ## Code insight
 
-Total: **2,867,110** lines of code across **9890** files in the top 5 languages.
+Total: **2,879,249** lines of code across **9903** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 1,509,989 | 207,744 | 132,425 | 7294 |
-| Rust | 875,157 | 25,842 | 63,274 | 1540 |
-| Json | 159,491 | 0 | 23 | 377 |
-| Tsx | 98,048 | 8,242 | 5,963 | 475 |
-| Python | 89,145 | 2,783 | 12,186 | 204 |
+| TypeScript | 1,518,505 | 208,908 | 132,985 | 7305 |
+| Rust | 877,355 | 26,008 | 63,556 | 1542 |
+| Json | 159,537 | 0 | 23 | 377 |
+| Tsx | 98,735 | 8,285 | 6,025 | 473 |
+| Python | 89,594 | 2,793 | 12,264 | 206 |
 
 ## Source
 
@@ -32,44 +32,44 @@ Total: **2,867,110** lines of code across **9890** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v19.4.0` (2026-11-30)
-- **Last commit**: 2026-12-01
+- **Latest**: `v19.4.1` (2026-12-01)
+- **Last commit**: 2026-12-02
 - **Assets in release**: 11
 
 ## Popularity
 
-- **Stars**: 40,291 · **Forks**: 4,700 · **Open issues**: 7,954 · **Contributors**: 962
+- **Stars**: 40,385 · **Forks**: 4,707 · **Open issues**: 8,003 · **Contributors**: 970
 
 ## Totals (cumulative)
 
-- **Releases**: 706 · **Merged PRs**: 7092 · **Open PRs**: 941 · **Closed issues**: 7598 · **Open issues**: 356 · **Commits**: 45303
+- **Releases**: 707 · **Merged PRs**: 7174 · **Open PRs**: 929 · **Closed issues**: 7670 · **Open issues**: 333 · **Commits**: 45908
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 30 | 1387 | 512 | 936 | 169 | 8338 |
-| last60d | 2026-10-02 | 75 | 2796 | 802 | 1974 | 266 | 14940 |
-| 90d | 2026-09-02 | 100 | 3962 | 873 | 3279 | 297 | 19678 |
-| last180d | 2026-06-04 | 100 | 6511 | 943 | 6789 | 354 | 33035 |
-| 360d | 2025-12-06 | 100 | 7090 | 943 | 7598 | 356 | 44019 |
-| last720d | 2024-12-11 | 100 | 7090 | 943 | 7598 | 356 | 45303 |
+| 30d | 2026-11-02 | 30 | 1426 | 500 | 961 | 163 | 8945 |
+| last60d | 2026-10-03 | 73 | 2824 | 784 | 2014 | 246 | 15547 |
+| 90d | 2026-09-03 | 100 | 4015 | 857 | 3302 | 275 | 20285 |
+| last180d | 2026-06-05 | 100 | 6576 | 929 | 6835 | 331 | 33642 |
+| 360d | 2025-12-07 | 100 | 7174 | 929 | 7670 | 333 | 44627 |
+| last720d | 2024-12-12 | 100 | 7174 | 929 | 7670 | 333 | 45908 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [LICENSE](https://github.com/can1357/oh-my-pi/releases/download/v19.4.0/LICENSE) | 1.1 KiB | `other` |
-| [omp-browser-relay-extension.zip](https://github.com/can1357/oh-my-pi/releases/download/v19.4.0/omp-browser-relay-extension.zip) | 296.3 KiB | `other` |
-| [omp-darwin-arm64](https://github.com/can1357/oh-my-pi/releases/download/v19.4.0/omp-darwin-arm64) | 238.9 MiB | `native/darwin/arm64` |
-| [omp-darwin-x64](https://github.com/can1357/oh-my-pi/releases/download/v19.4.0/omp-darwin-x64) | 251.6 MiB | `native/darwin/x64` |
-| [omp-linux-arm64](https://github.com/can1357/oh-my-pi/releases/download/v19.4.0/omp-linux-arm64) | 259.2 MiB | `native/linux/arm64` |
-| [omp-linux-musl-arm64](https://github.com/can1357/oh-my-pi/releases/download/v19.4.0/omp-linux-musl-arm64) | 251.8 MiB | `native/linux/arm64/musl` |
-| [omp-linux-musl-x64](https://github.com/can1357/oh-my-pi/releases/download/v19.4.0/omp-linux-musl-x64) | 255.8 MiB | `other` |
-| [omp-linux-x64](https://github.com/can1357/oh-my-pi/releases/download/v19.4.0/omp-linux-x64) | 316.3 MiB | `other` |
-| [omp-windows-arm64.exe](https://github.com/can1357/oh-my-pi/releases/download/v19.4.0/omp-windows-arm64.exe) | 249.6 MiB | `native/win/arm64` |
-| [omp-windows-x64.exe](https://github.com/can1357/oh-my-pi/releases/download/v19.4.0/omp-windows-x64.exe) | 266.5 MiB | `native/win/x64` |
-| [SHA256SUMS.txt](https://github.com/can1357/oh-my-pi/releases/download/v19.4.0/SHA256SUMS.txt) | 844 B | `other` |
+| [LICENSE](https://github.com/can1357/oh-my-pi/releases/download/v19.4.1/LICENSE) | 1.1 KiB | `other` |
+| [omp-browser-relay-extension.zip](https://github.com/can1357/oh-my-pi/releases/download/v19.4.1/omp-browser-relay-extension.zip) | 296.3 KiB | `other` |
+| [omp-darwin-arm64](https://github.com/can1357/oh-my-pi/releases/download/v19.4.1/omp-darwin-arm64) | 240.5 MiB | `native/darwin/arm64` |
+| [omp-darwin-x64](https://github.com/can1357/oh-my-pi/releases/download/v19.4.1/omp-darwin-x64) | 253.2 MiB | `native/darwin/x64` |
+| [omp-linux-arm64](https://github.com/can1357/oh-my-pi/releases/download/v19.4.1/omp-linux-arm64) | 260.8 MiB | `native/linux/arm64` |
+| [omp-linux-musl-arm64](https://github.com/can1357/oh-my-pi/releases/download/v19.4.1/omp-linux-musl-arm64) | 253.4 MiB | `native/linux/arm64/musl` |
+| [omp-linux-musl-x64](https://github.com/can1357/oh-my-pi/releases/download/v19.4.1/omp-linux-musl-x64) | 257.4 MiB | `other` |
+| [omp-linux-x64](https://github.com/can1357/oh-my-pi/releases/download/v19.4.1/omp-linux-x64) | 263.5 MiB | `other` |
+| [omp-windows-arm64.exe](https://github.com/can1357/oh-my-pi/releases/download/v19.4.1/omp-windows-arm64.exe) | 251.2 MiB | `native/win/arm64` |
+| [omp-windows-x64.exe](https://github.com/can1357/oh-my-pi/releases/download/v19.4.1/omp-windows-x64.exe) | 268.2 MiB | `native/win/x64` |
+| [SHA256SUMS.txt](https://github.com/can1357/oh-my-pi/releases/download/v19.4.1/SHA256SUMS.txt) | 844 B | `other` |
 
 ## Improve this data
 
@@ -80,4 +80,4 @@ Install metadata for oh-my-pi lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T18:29:46Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T22:38:37Z._
