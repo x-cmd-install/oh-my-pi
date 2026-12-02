@@ -1,0 +1,261 @@
+about:
+  description: "⌥ Coding agent with the IDE wired in. Built by Stencil Labs."
+  license: MIT
+  homepage: https://omp.sh
+  head: 2c974c4
+  archived: false
+  latestVersion: "v19.4.1"
+  latestRelease: "v19.4.1"
+  latestPrerelease: ""
+  collectedAt: 2026-12-02T22:32:26Z
+timeline:
+  created: 2025-12-31
+  lastCommit: 2026-12-02
+  lastVersion: 2026-12-01
+  lastRelease: 2026-12-01
+  lastPrerelease: 
+popularity:
+  star: 40385
+  watcher: 102
+  fork: 4707
+  release: 707
+  contributor: 970
+  pullRequest: 12375
+  issue: 8003
+language:
+  TypeScript: 76619900
+  Rust: 32841846
+  Python: 3805926
+  CSS: 244577
+  JavaScript: 212071
+  Nix: 146018
+  Shell: 134694
+  Starlark: 128127
+  Go: 115140
+  PowerShell: 21770
+  Objective-C: 21053
+  Swift: 20852
+  HTML: 19817
+  Julia: 17409
+  Dockerfile: 15665
+  Perl: 9490
+  AppleScript: 1570
+totalBytes: 114375925
+recent:
+  last30d:
+    since: 2026-11-02
+    release: 30
+    mergedPR: 1426
+    openPR: 500
+    closedIssue: 961
+    openIssue: 163
+    commit: 8945
+  last60d:
+    since: 2026-10-03
+    release: 73
+    mergedPR: 2824
+    openPR: 784
+    closedIssue: 2014
+    openIssue: 246
+    commit: 15547
+  last90d:
+    since: 2026-09-03
+    release: 100
+    mergedPR: 4015
+    openPR: 857
+    closedIssue: 3302
+    openIssue: 275
+    commit: 20285
+  last180d:
+    since: 2026-06-05
+    release: 100
+    mergedPR: 6576
+    openPR: 929
+    closedIssue: 6835
+    openIssue: 331
+    commit: 33642
+  last360d:
+    since: 2025-12-07
+    release: 100
+    mergedPR: 7174
+    openPR: 929
+    closedIssue: 7670
+    openIssue: 333
+    commit: 44627
+  last720d:
+    since: 2024-12-12
+    release: 100
+    mergedPR: 7174
+    openPR: 929
+    closedIssue: 7670
+    openIssue: 333
+    commit: 45908
+total:
+  release: 707
+  mergedPR: 7174
+  openPR: 929
+  closedIssue: 7670
+  openIssue: 333
+  commit: 45908
+---
+path: /home/runner/.x-repo/github.com/can1357/oh-my-pi
+collectedAt: 2026-12-02T22:37:28Z
+loc:
+  TypeScript:
+    code: 1518505
+    comments: 208908
+    blanks: 132985
+    files: 7305
+  Rust:
+    code: 877355
+    comments: 26008
+    blanks: 63556
+    files: 1542
+  Json:
+    code: 159537
+    comments: 0
+    blanks: 23
+    files: 377
+  Tsx:
+    code: 98735
+    comments: 8285
+    blanks: 6025
+    files: 473
+  Python:
+    code: 89594
+    comments: 2793
+    blanks: 12264
+    files: 206
+  C:
+    code: 63987
+    comments: 1
+    blanks: 30
+    files: 1
+  Protobuf:
+    code: 23695
+    comments: 370
+    blanks: 4040
+    files: 54
+  JavaScript:
+    code: 13377
+    comments: 828
+    blanks: 489
+    files: 28
+  Go:
+    code: 12032
+    comments: 294
+    blanks: 309
+    files: 17
+  Css:
+    code: 10208
+    comments: 403
+    blanks: 1637
+    files: 21
+  Toml:
+    code: 4286
+    comments: 526
+    blanks: 533
+    files: 106
+  Nix:
+    code: 2546
+    comments: 156
+    blanks: 54
+    files: 8
+  Sh:
+    code: 1348
+    comments: 317
+    blanks: 146
+    files: 80
+  Zsh:
+    code: 549
+    comments: 270
+    blanks: 54
+    files: 8
+  PowerShell:
+    code: 527
+    comments: 28
+    blanks: 4
+    files: 1
+  Swift:
+    code: 498
+    comments: 66
+    blanks: 60
+    files: 1
+  ObjectiveC:
+    code: 477
+    comments: 22
+    blanks: 35
+    files: 3
+  CHeader:
+    code: 476
+    comments: 64
+    blanks: 91
+    files: 3
+  Dockerfile:
+    code: 346
+    comments: 172
+    blanks: 92
+    files: 6
+  Julia:
+    code: 325
+    comments: 15
+    blanks: 17
+    files: 1
+  Html:
+    code: 308
+    comments: 4
+    blanks: 12
+    files: 24
+  Perl:
+    code: 262
+    comments: 6
+    blanks: 31
+    files: 4
+  Scheme:
+    code: 131
+    comments: 6
+    blanks: 28
+    files: 2
+  Yaml:
+    code: 95
+    comments: 65
+    blanks: 9
+    files: 1
+  Svg:
+    code: 21
+    comments: 6
+    blanks: 0
+    files: 2
+  Batch:
+    code: 20
+    comments: 0
+    blanks: 0
+    files: 20
+  Xml:
+    code: 9
+    comments: 0
+    blanks: 0
+    files: 2
+  Jupyter:
+    code: 0
+    comments: 0
+    blanks: 0
+    files: 2
+  Markdown:
+    code: 0
+    comments: 52058
+    blanks: 19899
+    files: 799
+  Text:
+    code: 0
+    comments: 61241
+    blanks: 4276
+    files: 189
+total:
+  code: 2884218
+  comments: 445522
+  blanks: 251353
+  files: 11286
+---
+
+---
