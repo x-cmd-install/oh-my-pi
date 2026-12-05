@@ -2,8 +2,8 @@
   srcname: oh-my-pi
   binname: oh-my-pi
   visiblename: oh-my-pi
-  version: 19.2.1
-  origversion: 19.2.1-1
+  version: 19.4.4
+  origversion: 19.4.4-1
   status: newest
   summary: Coding agent with the IDE wired in
   maintainers:
@@ -15,8 +15,8 @@
   srcname: oh-my-pi-bin
   binname: oh-my-pi-bin
   visiblename: oh-my-pi-bin
-  version: 19.2.1
-  origversion: 19.2.1-1
+  version: 19.4.4
+  origversion: 19.4.4-1
   status: newest
   summary: Coding agent with the IDE wired in (release binary)
   maintainers:
@@ -39,7 +39,7 @@
 - repo: chocolatey
   binname: oh-my-pi
   visiblename: Oh My Pi
-  version: 19.1.0
+  version: 19.3.0
   origversion: null
   status: outdated
   summary: A coding agent with the IDE wired in
@@ -47,7 +47,7 @@
   srcname: llm/oh-my-pi
   binname: oh-my-pi
   visiblename: oh-my-pi
-  version: 19.1.1
+  version: 19.4.1
   origversion: null
   status: outdated
   summary: oh-my-pi (omp) is a coding agent CLI built on Pi with batteries included
@@ -61,7 +61,7 @@
   subrepo: main
   binname: oh-my-pi
   visiblename: oh-my-pi
-  version: 19.2.1
+  version: 19.4.4
   origversion: null
   status: newest
   licenses:
