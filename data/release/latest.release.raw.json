@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1144,
       "digest": "sha256:16c45f9d667442781f03fa198914cc39abcaa48ec5ed8f644643e554ca2fbf63",
-      "download_count": 29,
+      "download_count": 154,
       "created_at": "2026-12-08T03:24:24Z",
       "updated_at": "2026-12-08T03:24:24Z",
       "browser_download_url": "https://github.com/can1357/oh-my-pi/releases/download/v19.4.9/LICENSE"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 305946,
       "digest": "sha256:282694b5cbb7b68dab21eee213567a5cd226229f0f34cda924c2251e55e09180",
-      "download_count": 14,
+      "download_count": 34,
       "created_at": "2026-12-08T03:24:24Z",
       "updated_at": "2026-12-08T03:24:25Z",
       "browser_download_url": "https://github.com/can1357/oh-my-pi/releases/download/v19.4.9/omp-browser-relay-extension.zip"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 294767920,
       "digest": "sha256:ed141c10212420d54b5648db8aa6464c6e45784be8e773cace2f6db6299a2682",
-      "download_count": 1695,
+      "download_count": 3478,
       "created_at": "2026-12-08T03:24:24Z",
       "updated_at": "2026-12-08T03:24:50Z",
       "browser_download_url": "https://github.com/can1357/oh-my-pi/releases/download/v19.4.9/omp-darwin-arm64"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 308231840,
       "digest": "sha256:52d2b2e6d6783ab2e68f829068b47ea60c428c17bd551c698ea3ae67924d5f82",
-      "download_count": 63,
+      "download_count": 169,
       "created_at": "2026-12-08T03:24:24Z",
       "updated_at": "2026-12-08T03:24:50Z",
       "browser_download_url": "https://github.com/can1357/oh-my-pi/releases/download/v19.4.9/omp-darwin-x64"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 315673592,
       "digest": "sha256:3a7e970e4e258cf9cf2e8e0dcef7551aa1bda78525cbdbd6b04600dc8597af2a",
-      "download_count": 372,
+      "download_count": 1215,
       "created_at": "2026-12-08T03:24:24Z",
       "updated_at": "2026-12-08T03:24:45Z",
       "browser_download_url": "https://github.com/can1357/oh-my-pi/releases/download/v19.4.9/omp-linux-arm64"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 308092120,
       "digest": "sha256:a43348260e69a4ee34e815b89f404740a3ca6cb89489bcda8c85778c2fbc1493",
-      "download_count": 19,
+      "download_count": 42,
       "created_at": "2026-12-08T03:24:24Z",
       "updated_at": "2026-12-08T03:24:45Z",
       "browser_download_url": "https://github.com/can1357/oh-my-pi/releases/download/v19.4.9/omp-linux-musl-arm64"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 312272408,
       "digest": "sha256:96730d8be72c5493cedf4446288fb591f27db9cedebb6b5d09000e75b92483da",
-      "download_count": 22,
+      "download_count": 64,
       "created_at": "2026-12-08T03:24:24Z",
       "updated_at": "2026-12-08T03:24:43Z",
       "browser_download_url": "https://github.com/can1357/oh-my-pi/releases/download/v19.4.9/omp-linux-musl-x64"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 318724272,
       "digest": "sha256:c75620e4733fb5d49cb2d0690c50758c2594bce64e6c30604b7adc3e9cb5c156",
-      "download_count": 2543,
+      "download_count": 9429,
       "created_at": "2026-12-08T03:24:24Z",
       "updated_at": "2026-12-08T03:24:44Z",
       "browser_download_url": "https://github.com/can1357/oh-my-pi/releases/download/v19.4.9/omp-linux-x64"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 305731328,
       "digest": "sha256:5948080992e70accdce100e61d8040e2dff76eb5aa3d387401f8072ff94d09f0",
-      "download_count": 23,
+      "download_count": 42,
       "created_at": "2026-12-08T03:24:24Z",
       "updated_at": "2026-12-08T03:24:46Z",
       "browser_download_url": "https://github.com/can1357/oh-my-pi/releases/download/v19.4.9/omp-windows-arm64.exe"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 323537664,
       "digest": "sha256:5651e9da8ddccff38579781dc08b9bcd9f8b5a9245698b3a53fd7966b4cffe2a",
-      "download_count": 645,
+      "download_count": 2296,
       "created_at": "2026-12-08T03:24:24Z",
       "updated_at": "2026-12-08T03:24:45Z",
       "browser_download_url": "https://github.com/can1357/oh-my-pi/releases/download/v19.4.9/omp-windows-x64.exe"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 844,
       "digest": "sha256:d2409947908270d4d557eb2f579a036a18ebf62e93480f5dd72c6e551b5a3ad3",
-      "download_count": 2027,
+      "download_count": 7927,
       "created_at": "2026-12-08T03:24:24Z",
       "updated_at": "2026-12-08T03:24:24Z",
       "browser_download_url": "https://github.com/can1357/oh-my-pi/releases/download/v19.4.9/SHA256SUMS.txt"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 10897,
       "digest": "sha256:3a6d6034fe355770f962196e51a35cbeaea0feed59c9ffe4392911ccd1ff7763",
-      "download_count": 16,
+      "download_count": 40,
       "created_at": "2026-12-08T03:24:24Z",
       "updated_at": "2026-12-08T03:24:25Z",
       "browser_download_url": "https://github.com/can1357/oh-my-pi/releases/download/v19.4.9/SHA256SUMS.txt.p7s"
