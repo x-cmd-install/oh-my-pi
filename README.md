@@ -14,15 +14,15 @@ x install oh-my-pi
 
 ## Code insight
 
-Total: **3,041,251** lines of code across **10323** files in the top 5 languages.
+Total: **3,078,274** lines of code across **10407** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 1,638,488 | 222,422 | 141,534 | 7623 |
-| Rust | 891,752 | 26,780 | 65,283 | 1590 |
-| Json | 158,543 | 0 | 27 | 383 |
-| Tsx | 109,355 | 9,348 | 6,647 | 517 |
-| Python | 91,146 | 2,906 | 12,465 | 210 |
+| TypeScript | 1,652,088 | 224,216 | 142,405 | 7651 |
+| Rust | 913,074 | 27,335 | 66,621 | 1643 |
+| Json | 158,736 | 0 | 27 | 383 |
+| Tsx | 110,475 | 9,557 | 6,712 | 520 |
+| Python | 91,189 | 2,904 | 12,486 | 210 |
 
 ## Source
 
@@ -33,27 +33,27 @@ Total: **3,041,251** lines of code across **10323** files in the top 5 languages
 ## Release
 
 - **Latest**: `v19.6.1` (2026-12-14)
-- **Last commit**: 2026-12-14
+- **Last commit**: 2026-12-15
 - **Assets in release**: 12
 
 ## Popularity
 
-- **Stars**: 41,134 · **Forks**: 4,880 · **Open issues**: 8,456 · **Contributors**: 1,030
+- **Stars**: 41,206 · **Forks**: 4,898 · **Open issues**: 8,505 · **Contributors**: 1,032
 
 ## Totals (cumulative)
 
-- **Releases**: 722 · **Merged PRs**: 7643 · **Open PRs**: 1026 · **Closed issues**: 7969 · **Open issues**: 487 · **Commits**: 49117
+- **Releases**: 722 · **Merged PRs**: 7653 · **Open PRs**: 1126 · **Closed issues**: 7978 · **Open issues**: 527 · **Commits**: 49296
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 31 | 1251 | 637 | 838 | 329 | 8341 |
-| last60d | 2026-10-15 | 63 | 2608 | 843 | 1789 | 398 | 15530 |
-| 90d | 2026-09-15 | 100 | 4012 | 965 | 3018 | 427 | 21537 |
-| last180d | 2026-06-17 | 100 | 6751 | 1026 | 6748 | 481 | 34343 |
-| 360d | 2025-12-19 | 100 | 7643 | 1026 | 7969 | 487 | 46536 |
-| last720d | 2024-12-24 | 100 | 7643 | 1026 | 7969 | 487 | 49117 |
+| 30d | 2026-11-15 | 29 | 1241 | 725 | 820 | 375 | 8522 |
+| last60d | 2026-10-16 | 62 | 2568 | 934 | 1753 | 440 | 15711 |
+| 90d | 2026-09-16 | 100 | 3993 | 1061 | 2999 | 468 | 21718 |
+| last180d | 2026-06-18 | 100 | 6732 | 1126 | 6719 | 521 | 34524 |
+| 360d | 2025-12-20 | 100 | 7653 | 1126 | 7981 | 527 | 46717 |
+| last720d | 2024-12-25 | 100 | 7653 | 1126 | 7981 | 527 | 49296 |
 
 ## Release assets
 
@@ -72,10 +72,6 @@ Total: **3,041,251** lines of code across **10323** files in the top 5 languages
 | [SHA256SUMS.txt](https://github.com/can1357/oh-my-pi/releases/download/v19.6.1/SHA256SUMS.txt) | 844 B | `other` |
 | [SHA256SUMS.txt.p7s](https://github.com/can1357/oh-my-pi/releases/download/v19.6.1/SHA256SUMS.txt.p7s) | 10.6 KiB | `other` |
 
-## Distribution status
-
-Reported by **6** distros on [repology.org](https://repology.org/project/oh-my-pi). **3** are ✅ on the latest upstream release, **2** are ⚠️ on an older version.
-
 ## Improve this data
 
 Install metadata for oh-my-pi lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `oh-my-pi` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -85,4 +81,4 @@ Install metadata for oh-my-pi lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T15:50:50Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:10:19Z._
