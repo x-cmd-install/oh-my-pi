@@ -14,14 +14,14 @@ x install oh-my-pi
 
 ## Code insight
 
-Total: **3,092,330** lines of code across **10257** files in the top 5 languages.
+Total: **3,098,677** lines of code across **10265** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 1,700,884 | 225,008 | 146,499 | 7749 |
-| Rust | 918,884 | 27,384 | 67,099 | 1649 |
+| TypeScript | 1,706,212 | 225,407 | 146,904 | 7757 |
+| Rust | 919,454 | 27,408 | 67,156 | 1649 |
 | Json | 156,226 | 0 | 27 | 385 |
-| Tsx | 105,750 | 9,587 | 6,442 | 472 |
+| Tsx | 106,185 | 9,615 | 6,467 | 472 |
 | C | 63,997 | 11 | 33 | 2 |
 
 ## Source
@@ -33,27 +33,27 @@ Total: **3,092,330** lines of code across **10257** files in the top 5 languages
 ## Release
 
 - **Latest**: `v19.8.14` (2026-12-24)
-- **Last commit**: 2026-12-24
+- **Last commit**: 2026-12-26
 - **Assets in release**: 12
 
 ## Popularity
 
-- **Stars**: 41,890 · **Forks**: 5,026 · **Open issues**: 8,881 · **Contributors**: 1,073
+- **Stars**: 42,000 · **Forks**: 5,060 · **Open issues**: 8,937 · **Contributors**: 1,075
 
 ## Totals (cumulative)
 
-- **Releases**: 738 · **Merged PRs**: 8017 · **Open PRs**: 1453 · **Closed issues**: 8181 · **Open issues**: 700 · **Commits**: 51627
+- **Releases**: 738 · **Merged PRs**: 8047 · **Open PRs**: 1662 · **Closed issues**: 8205 · **Open issues**: 732 · **Commits**: 51801
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 36 | 1198 | 953 | 683 | 548 | 8565 |
-| last60d | 2026-10-25 | 69 | 2574 | 1205 | 1657 | 611 | 16700 |
-| 90d | 2026-09-25 | 100 | 4083 | 1383 | 2779 | 638 | 23062 |
-| last180d | 2026-06-27 | 100 | 6876 | 1453 | 6643 | 692 | 35796 |
-| 360d | 2025-12-29 | 100 | 8017 | 1453 | 8181 | 700 | 47757 |
-| last720d | 2025-01-03 | 100 | 8017 | 1453 | 8181 | 700 | 51627 |
+| 30d | 2026-11-26 | 34 | 1121 | 1143 | 606 | 571 | 8743 |
+| last60d | 2026-10-27 | 68 | 2507 | 1403 | 1630 | 643 | 16878 |
+| 90d | 2026-09-27 | 100 | 4008 | 1587 | 2735 | 671 | 23240 |
+| last180d | 2026-06-29 | 100 | 6857 | 1662 | 6603 | 724 | 35974 |
+| 360d | 2025-12-31 | 100 | 8047 | 1662 | 8205 | 732 | 47935 |
+| last720d | 2025-01-05 | 100 | 8047 | 1662 | 8205 | 732 | 51801 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for oh-my-pi lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T07:05:50Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:42:29Z._
