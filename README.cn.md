@@ -14,14 +14,14 @@ x install oh-my-pi
 
 ## 代码洞察
 
-合计: **3,170,600** 行代码（覆盖前 5 种语言、共 **10471** 个文件）。
+合计: **3,179,576** 行代码（覆盖前 5 种语言、共 **10490** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| TypeScript | 1,771,306 | 230,536 | 151,379 | 7937 |
-| Rust | 922,484 | 27,534 | 67,403 | 1649 |
-| Json | 156,550 | 0 | 23 | 403 |
-| Tsx | 107,705 | 9,792 | 6,549 | 480 |
+| TypeScript | 1,778,246 | 231,139 | 152,026 | 7955 |
+| Rust | 923,514 | 27,554 | 67,510 | 1650 |
+| Json | 156,910 | 0 | 23 | 403 |
+| Tsx | 107,705 | 9,790 | 6,546 | 480 |
 | C | 63,997 | 11 | 33 | 2 |
 
 ## 源代码
@@ -32,45 +32,45 @@ x install oh-my-pi
 
 ## 发布
 
-- **最新版本**: `v19.9.1` (2026-12-30)
-- **最近提交**: 2026-12-31
+- **最新版本**: `v19.9.2` (2027-01-01)
+- **最近提交**: 2027-01-02
 - **Release 含资产**: 12 个
 
 ## 流行度
 
-- **Star**: 42,336 · **Fork**: 5,140 · **开放 issue**: 9,208 · **贡献者**: 1,082
+- **Star**: 42,384 · **Fork**: 5,156 · **开放 issue**: 9,227 · **贡献者**: 1,090
 
 ## 累计统计
 
-- **发布数**: 742 · **已合并 PR**: 8227 · **开放 PR**: 1877 · **已关闭 issue**: 8279 · **开放 issue**: 929 · **提交数**: 52934
+- **发布数**: 743 · **已合并 PR**: 8282 · **开放 PR**: 1858 · **已关闭 issue**: 8311 · **开放 issue**: 916 · **提交数**: 53216
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 35 | 993 | 1269 | 485 | 732 | 6295 |
-| last60d | 2026-11-02 | 65 | 2488 | 1599 | 1500 | 838 | 16400 |
-| 90d | 2026-10-03 | 100 | 3893 | 1786 | 2611 | 864 | 22997 |
-| last180d | 2026-07-05 | 100 | 6809 | 1877 | 6442 | 920 | 35796 |
-| 360d | 2026-01-06 | 100 | 8227 | 1877 | 8279 | 929 | 48136 |
-| last720d | 2025-01-11 | 100 | 8227 | 1877 | 8279 | 929 | 52934 |
+| 30d | 2026-12-03 | 36 | 994 | 1211 | 481 | 704 | 6580 |
+| last60d | 2026-11-03 | 65 | 2474 | 1577 | 1502 | 824 | 16685 |
+| 90d | 2026-10-04 | 100 | 3897 | 1763 | 2601 | 852 | 23282 |
+| last180d | 2026-07-06 | 100 | 6832 | 1857 | 6422 | 907 | 36081 |
+| 360d | 2026-01-07 | 100 | 8282 | 1858 | 8311 | 916 | 48421 |
+| last720d | 2025-01-12 | 100 | 8282 | 1858 | 8311 | 916 | 53216 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [LICENSE](https://github.com/can1357/oh-my-pi/releases/download/v19.9.1/LICENSE) | 1.1 KiB | `other` |
-| [omp-browser-relay-extension.zip](https://github.com/can1357/oh-my-pi/releases/download/v19.9.1/omp-browser-relay-extension.zip) | 357.9 KiB | `other` |
-| [omp-darwin-arm64](https://github.com/can1357/oh-my-pi/releases/download/v19.9.1/omp-darwin-arm64) | 350.8 MiB | `native/darwin/arm64` |
-| [omp-darwin-x64](https://github.com/can1357/oh-my-pi/releases/download/v19.9.1/omp-darwin-x64) | 365.9 MiB | `native/darwin/x64` |
-| [omp-linux-arm64](https://github.com/can1357/oh-my-pi/releases/download/v19.9.1/omp-linux-arm64) | 356.6 MiB | `native/linux/arm64` |
-| [omp-linux-musl-arm64](https://github.com/can1357/oh-my-pi/releases/download/v19.9.1/omp-linux-musl-arm64) | 346.1 MiB | `native/linux/arm64/musl` |
-| [omp-linux-musl-x64](https://github.com/can1357/oh-my-pi/releases/download/v19.9.1/omp-linux-musl-x64) | 362.1 MiB | `other` |
-| [omp-linux-x64](https://github.com/can1357/oh-my-pi/releases/download/v19.9.1/omp-linux-x64) | 375.4 MiB | `other` |
-| [omp-windows-arm64.exe](https://github.com/can1357/oh-my-pi/releases/download/v19.9.1/omp-windows-arm64.exe) | 360.2 MiB | `native/win/arm64` |
-| [omp-windows-x64.exe](https://github.com/can1357/oh-my-pi/releases/download/v19.9.1/omp-windows-x64.exe) | 375.8 MiB | `native/win/x64` |
-| [SHA256SUMS.txt](https://github.com/can1357/oh-my-pi/releases/download/v19.9.1/SHA256SUMS.txt) | 844 B | `other` |
-| [SHA256SUMS.txt.p7s](https://github.com/can1357/oh-my-pi/releases/download/v19.9.1/SHA256SUMS.txt.p7s) | 10.6 KiB | `other` |
+| [LICENSE](https://github.com/can1357/oh-my-pi/releases/download/v19.9.2/LICENSE) | 1.1 KiB | `other` |
+| [omp-browser-relay-extension.zip](https://github.com/can1357/oh-my-pi/releases/download/v19.9.2/omp-browser-relay-extension.zip) | 357.9 KiB | `other` |
+| [omp-darwin-arm64](https://github.com/can1357/oh-my-pi/releases/download/v19.9.2/omp-darwin-arm64) | 351.2 MiB | `native/darwin/arm64` |
+| [omp-darwin-x64](https://github.com/can1357/oh-my-pi/releases/download/v19.9.2/omp-darwin-x64) | 366.3 MiB | `native/darwin/x64` |
+| [omp-linux-arm64](https://github.com/can1357/oh-my-pi/releases/download/v19.9.2/omp-linux-arm64) | 357.1 MiB | `native/linux/arm64` |
+| [omp-linux-musl-arm64](https://github.com/can1357/oh-my-pi/releases/download/v19.9.2/omp-linux-musl-arm64) | 346.4 MiB | `native/linux/arm64/musl` |
+| [omp-linux-musl-x64](https://github.com/can1357/oh-my-pi/releases/download/v19.9.2/omp-linux-musl-x64) | 362.5 MiB | `other` |
+| [omp-linux-x64](https://github.com/can1357/oh-my-pi/releases/download/v19.9.2/omp-linux-x64) | 375.8 MiB | `other` |
+| [omp-windows-arm64.exe](https://github.com/can1357/oh-my-pi/releases/download/v19.9.2/omp-windows-arm64.exe) | 360.6 MiB | `native/win/arm64` |
+| [omp-windows-x64.exe](https://github.com/can1357/oh-my-pi/releases/download/v19.9.2/omp-windows-x64.exe) | 376.2 MiB | `native/win/x64` |
+| [SHA256SUMS.txt](https://github.com/can1357/oh-my-pi/releases/download/v19.9.2/SHA256SUMS.txt) | 844 B | `other` |
+| [SHA256SUMS.txt.p7s](https://github.com/can1357/oh-my-pi/releases/download/v19.9.2/SHA256SUMS.txt.p7s) | 10.6 KiB | `other` |
 
 ## 改进这些数据
 
@@ -81,4 +81,4 @@ oh-my-pi 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/270101.yml` · 2027-01-01T07:40:56Z._
+_数据快照: `data/card/270102.yml` · 2027-01-02T07:05:28Z._
